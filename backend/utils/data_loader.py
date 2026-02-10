@@ -18,7 +18,8 @@ class DataLoader:
                     return pd.DataFrame()
                     
                 df = pd.read_csv(file_path)
-                df['Date'] = pd.to_datetime(df['Date'], format='%d-%b-%y')
+                # Parse dates - handle mixed formats (DD-Mon-YY and "Mon DD, YYYY")
+                df['Date'] = pd.to_datetime(df['Date'], format='mixed', dayfirst=True)
                 df = df.sort_values('Date')
                 # Fill missing values
                 df = df.ffill()

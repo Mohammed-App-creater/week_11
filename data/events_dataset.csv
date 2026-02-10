@@ -1,0 +1,14 @@
+event_date,event_type,event_name,description
+1990-08-02,Geopolitical,Gulf War Begins,Iraq invades Kuwait, leading to a spike in oil prices due to supply fears.
+1991-01-17,Geopolitical,Gulf War - Operation Desert Storm,Coalition forces begin combat operations, initially causing volatility then price drops as supply risks abate.
+1997-07-01,Economic,Asian Financial Crisis,Currency devaluations in East Asia lead to reduced demand and lower oil prices.
+1999-03-01,OPEC,OPEC Cutbacks,OPEC members agree to cut production to boost flagging oil prices.
+2001-09-11,Geopolitical,9/11 Attacks,Terrorist attacks in the US cause immediate market uncertainty and economic slowdown fears.
+2003-03-20,Geopolitical,Iraq War Begins,US-led invasion of Iraq causes supply disruption concerns.
+2008-07-11,Economic,2008 Financial Crisis Peak,Oil prices hit historic highs before crashing as the global financial crisis unfolds.
+2011-02-15,Geopolitical,Arab Spring - Libya Civil War,Conflict in Libya disrupts oil production, pushing prices higher.
+2014-11-27,OPEC,OPEC Market Share Strategy,OPEC decides not to cut production despite oversupply, leading to a price crash.
+2016-01-01,Policy,Iran Sanctions Lifted,Nuclear deal implementation leads to increased Iranian oil exports.
+2020-03-11,Health,COVID-19 Pandemic Declaration,Global lockdowns decimate oil demand, leading to negative WTI prices and Brent crash.
+2022-02-24,Geopolitical,Russia-Ukraine War,Invasion leads to sanctions on Russia and fears of energy supply disruptions.
+2022-10-05,OPEC,OPEC+ Production Cut,Major cut announced to support prices amidst recession fears.

@@ -17,8 +17,8 @@ def load_and_clean_data(filepath):
     print(f"Loading data from {filepath}...")
     try:
         df = pd.read_csv(filepath)
-        # Parse dates - format appears to be DD-Mon-YY based on file inspection
-        df['Date'] = pd.to_datetime(df['Date'], format='%d-%b-%y')
+        # Parse dates - handle mixed formats (DD-Mon-YY and "Mon DD, YYYY")
+        df['Date'] = pd.to_datetime(df['Date'], format='mixed', dayfirst=True)
         df = df.sort_values('Date')
         df = df.set_index('Date')
         

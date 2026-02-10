@@ -64,7 +64,7 @@ notebook_content = {
     "data_path = \"../data/raw/BrentOilPrices.csv\"\n",
     "try:\n",
     "    df = pd.read_csv(data_path)\n",
-    "    df['Date'] = pd.to_datetime(df['Date'], format='%d-%b-%y')\n",
+    "    df['Date'] = pd.to_datetime(df['Date'], format='mixed', dayfirst=True)\n",
     "    df = df.sort_values('Date').set_index('Date')\n",
     "    \n",
     "    # Handle missing values (forward fill)\n",
